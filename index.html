@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Productivity Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="app">
+
+    <h1 class="title">Personal Productivity Dashboard</h1>
+
+    <!-- TODAY LABEL -->
+    <div class="day-switch single">
+      <span id="currentDayLabel">Today</span>
+    </div>
+
+    <!-- MODE BUTTONS -->
+    <div class="mode-buttons">
+      <button id="toggleThemeBtn" class="mode-btn">Toggle Light/Dark</button>
+      <button id="focusModeBtn" class="mode-btn">Focus Mode</button>
+    </div>
+
+    <!-- TABS -->
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="today">Today</button>
+      <button class="tab-btn" data-tab="goals">Goals</button>
+      <button class="tab-btn" data-tab="notes">Notes</button>
+    </div>
+
+    <!-- DASHBOARD CARD -->
+    <div class="dashboard-card">
+      <div class="item-display">
+        <img id="itemIcon" class="item-icon" alt="">
+        <h3 id="itemTitle"></h3>
+        <p id="itemDesc"></p>
+        <ul id="itemList"></ul>
+      </div>
+
+      <!-- CAROUSEL -->
+      <div class="carousel">
+        <button id="prevItem">◀</button>
+        <span id="itemCounter"></span>
+        <button id="nextItem">▶</button>
+      </div>
+    </div>
+
+    <!-- STUDY TIMER (FOCUS MODE) -->
+    <div id="focusTimer" class="timer-box hidden">
+      <h2>Focus Study Timer</h2>
+      <div id="timerDisplay">25:00</div>
+
+      <div class="timer-controls">
+        <button id="startTimerBtn" class="mode-btn small">Start</button>
+        <button id="pauseTimerBtn" class="mode-btn small">Pause</button>
+        <button id="resetTimerBtn" class="mode-btn small">Reset</button>
+      </div>
+    </div>
+
+    <!-- QUOTE SECTION -->
+    <div class="quote-section">
+      <h2>Daily Quote of the Day</h2>
+      <div class="quote-card">
+        <p id="quoteText">Loading quote...</p>
+        <button id="newQuoteBtn" class="mode-btn small">New Quote</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
